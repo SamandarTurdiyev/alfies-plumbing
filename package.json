@@ -1,0 +1,19 @@
+{
+  "name": "alfies-plumbing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Alfie's Plumbing & Drains website (Eleventy + Decap CMS)",
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "cms": "decap-server"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "decap-server": "^3.11.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

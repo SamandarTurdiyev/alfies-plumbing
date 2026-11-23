@@ -1,0 +1,14 @@
+{
+  "eyebrow": "Warning signs",
+  "title": "Is your drain about to block?",
+  "lede": "Blockages rarely happen all at once. Catch these early and it's usually a quicker, cheaper fix.",
+  "items": [
+    { "icon": "slow", "title": "Slow draining", "text": "Water takes longer and longer to leave the sink, bath or shower." },
+    { "icon": "sound", "title": "Gurgling noises", "text": "Plugholes or the toilet gurgle after you run water or flush." },
+    { "icon": "smell", "title": "Bad smells", "text": "A sewage smell from plugholes, drains or around outside gullies." },
+    { "icon": "up", "title": "Water backing up", "text": "Dirty water comes up in the shower tray, bath or sink." },
+    { "icon": "toilet", "title": "Toilet rising", "text": "The water level climbs high when you flush, then drains slowly." },
+    { "icon": "drain", "title": "Overflowing drain", "text": "A manhole or outside gully is full or spilling over." }
+  ],
+  "ctaText": "Spotted one? Call before it overflows."
+}

@@ -1,0 +1,51 @@
+/* Shared styles for Alfie's Plumbing & Drains secondary pages (privacy, terms, thanks, 404). */
+:root {
+  --navy: #0D1B2A; --navy-3: #22384F; --yellow: #FFC72C; --yellow-2: #F2B705;
+  --bg: #FFFFFF; --bg-2: #F2F4F7; --text: #0D1B2A; --muted: #4E5D6E; --line: #DCE1E7;
+  --on-navy: #FFFFFF; --on-navy-muted: #A9B6C6; --blue: #1F6FEB; --water: #1F7AE0;
+  --head: "Archivo", "Arial Narrow", "Segoe UI", sans-serif;
+  --body: "Archivo", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--body); font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+a { color: var(--blue); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.wrap { max-width: 1200px; margin-inline: auto; padding-inline: clamp(16px, 4vw, 40px); }
+.head { border-bottom: 1px solid var(--line); }
+.head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 78px; flex-wrap: wrap; }
+.logo { text-decoration: none; color: var(--navy); }
+.wm { display: grid; justify-items: center; white-space: nowrap; }
+.wm .name { font-family: "Yellowtail", "Brush Script MT", cursive; font-size: 40px; line-height: .95; transform: rotate(-4deg); }
+.wm svg { width: 124px; height: 16px; margin-top: -3px; }
+.wm .caps { font-family: var(--head); font-weight: 800; font-stretch: 85%; font-size: 10.5px; letter-spacing: .22em; line-height: 1; margin-top: 2px; }
+.call { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 8px; background: var(--yellow); color: var(--navy); font-weight: 700; text-decoration: none; }
+.call:hover { background: var(--yellow-2); }
+main.doc { max-width: 760px; margin-inline: auto; padding-inline: clamp(16px, 4vw, 40px); padding-block: clamp(40px, 6vw, 72px); }
+.eyebrow { margin: 0; font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
+h1 { font-family: var(--head); font-stretch: 78%; font-weight: 800; font-size: clamp(38px, 5.4vw, 56px); line-height: 1.02; margin: 10px 0 8px; text-wrap: balance; }
+h2 { font-family: var(--head); font-stretch: 82%; font-weight: 800; font-size: 26px; line-height: 1.15; margin: 40px 0 8px; }
+.updated { color: var(--muted); font-size: 15px; margin: 0 0 24px; }
+p, li { max-width: 68ch; }
+ul { padding-left: 22px; }
+li + li { margin-top: 6px; }
+.box { background: var(--bg-2); border-left: 4px solid var(--yellow); padding: 20px 22px; margin: 20px 0; }
+.box p:first-child { margin-top: 0; }
+.box p:last-child { margin-bottom: 0; }
+.toc { background: var(--bg-2); border-radius: 10px; padding: 18px 22px; margin: 8px 0 28px; }
+.toc p { margin: 0 0 8px; font-weight: 700; }
+.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 32px; font-size: 15px; }
+.toc li + li { margin-top: 4px; }
+@media (max-width: 560px) { .toc ol { columns: 1; } }
+h2 { scroll-margin-top: 16px; }
+.clause { margin: 0 0 10px; }
+.clause b { color: var(--navy); }
+dl.defs { margin: 12px 0; display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 8px 16px; }
+dl.defs dt { font-weight: 700; }
+dl.defs dd { margin: 0; }
+@media (max-width: 520px) { dl.defs { grid-template-columns: minmax(0, 1fr); gap: 2px; } dl.defs dd { margin-bottom: 8px; } }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 24px; border-radius: 8px; background: var(--navy); color: var(--on-navy); font-weight: 700; text-decoration: none; }
+.btn:hover { background: var(--navy-3); }
+.foot { background: var(--navy); color: var(--on-navy-muted); font-size: 14px; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-block: 24px; }
+.foot a { color: var(--on-navy); }

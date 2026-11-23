@@ -1,0 +1,74 @@
+{
+  "eyebrow": "Real jobs",
+  "title": "Recent jobs, before and after",
+  "lede": "Photos taken by our plumbers on recent call-outs. This is what we deal with, and how we leave it.",
+  "items": [
+    {
+      "tag": "Restaurant · Internal manhole",
+      "title": "Fat blockage under a commercial kitchen",
+      "text": "Cooking fat had set solid inside the chamber and was backing up the kitchen drains. We broke it up with high-pressure jetting and got the channel flowing again.",
+      "tipLabel": "For food businesses:",
+      "tip": "regular jetting stops fat building up again. Ask us about a maintenance visit.",
+      "photos": [
+        { "image": "/images/drains/restaurant-before.jpg", "alt": "Solid white fat blockage sitting in the channel of an internal manhole", "caption": "1 · Before" },
+        { "image": "/images/drains/restaurant-jetting.jpg", "alt": "High-pressure jetting hose cutting into the fat blockage", "caption": "2 · Jetting" },
+        { "image": "/images/drains/restaurant-after.jpg", "alt": "The opened manhole with the channel clear and water flowing", "caption": "3 · Cleared" }
+      ]
+    },
+    {
+      "tag": "House · Garden manhole · Night call-out",
+      "title": "Flooded garden after dark",
+      "text": "Called out at night to a garden under water, with the manhole full to the top. We jetted the drain run until the chamber was clear and the water could drain away.",
+      "tipLabel": "Out of hours?",
+      "tip": "We answer 24 hours a day, 7 days a week.",
+      "photos": [
+        { "image": "/images/drains/garden-flooded.jpg", "alt": "Garden at night with standing water covering the ground around a manhole", "caption": "1 · Flooded" },
+        { "image": "/images/drains/garden-jetting.jpg", "alt": "Manhole cover lifted, chamber full of black water, jetting hose going in", "caption": "2 · Jetting" },
+        { "image": "/images/drains/garden-after.jpg", "alt": "The same manhole emptied, with the channel and pipe visible and clear", "caption": "3 · Cleared" }
+      ]
+    },
+    {
+      "tag": "Kitchen · Pipework repair",
+      "title": "Corroded valves under a kitchen sink",
+      "text": "The isolation and washing machine valves under this sink had corroded and were starting to weep. We cut out the old fittings and fitted new copper pipework with fresh isolation and appliance valves.",
+      "tipLabel": "Spotted green or white crust on a valve?",
+      "tip": "That's usually a slow leak. It's a quick fix now, and a ruined cupboard later.",
+      "photos": [
+        { "image": "/images/jobs/valves-before.jpg", "alt": "Corroded isolation and washing machine valves under a kitchen sink", "caption": "1 · Before" },
+        { "image": "/images/jobs/valves-after.jpg", "alt": "New copper pipework with new isolation valves and blue and red washing machine valves", "caption": "2 · After" }
+      ]
+    },
+    {
+      "tag": "Mains water · Limescale protection",
+      "title": "Scale reducer replaced on the incoming main",
+      "text": "An old in-line limescale inhibitor on the incoming water main was replaced with a new unit and fresh fittings, helping protect the hot water system, taps and appliances from hard-water scale.",
+      "tipLabel": "",
+      "tip": "",
+      "photos": [
+        { "image": "/images/jobs/scale-before.jpg", "alt": "Old blue Limefighter scale inhibitor on a copper pipe against a brick wall", "caption": "1 · Before" },
+        { "image": "/images/jobs/scale-after.jpg", "alt": "New chrome in-line scale reducer fitted with new copper and compression fittings", "caption": "2 · After" }
+      ]
+    }
+  ],
+  "callouts": [
+    {
+      "title": "Sound familiar?",
+      "items": [
+        { "image": "/images/drains/sink-blocked.jpg", "alt": "Kitchen sink full of standing water that won't drain", "title": "Sink full and not draining", "service": "Sink unblocking" },
+        { "image": "/images/drains/toilet-blocked.jpg", "alt": "Toilet bowl filled to the rim with dirty water", "title": "Toilet filled to the rim", "service": "Toilet unblocking" },
+        { "image": "/images/drains/manhole-full.jpg", "alt": "Outside manhole chamber filled with dark water", "title": "Outside manhole full", "service": "Outside drain clearing" },
+        { "image": "/images/drains/chamber-wipes.jpg", "alt": "Wet wipes caught on the side of a drain chamber", "title": "Wet wipes snagging the drain", "service": "High-pressure jetting" }
+      ]
+    },
+    {
+      "title": "Leaks, showers, toilets and hot water",
+      "items": [
+        { "image": "/images/jobs/leak-floor.jpg", "alt": "Wet floor void under copper heating and water pipes", "title": "Hidden leak under the floor", "service": "Leak tracing and repair" },
+        { "image": "/images/jobs/shower-inside.jpg", "alt": "Inside of an electric shower with corrosion and water damage at the bottom of the case", "title": "Electric shower running cold", "service": "Shower repairs" },
+        { "image": "/images/jobs/cistern.jpg", "alt": "Open toilet cistern showing the fill valve, float and flush mechanism", "title": "Toilet that won't stop filling", "service": "Cistern repairs" },
+        { "image": "/images/jobs/cylinder.jpg", "alt": "Hot water cylinder and copper pipework in an airing cupboard", "title": "No hot water", "service": "Cylinder and pipework repairs" }
+      ]
+    }
+  ],
+  "ctaText": "Got one of these right now?"
+}

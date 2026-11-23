@@ -1,0 +1,101 @@
+{
+  "eyebrow": "Bathrooms · Tiling · Heating",
+  "badge": "Illustrative examples",
+  "title": "See what a refit can do",
+  "lede": "Drag across each picture to compare before and after. These examples show the kind of bathroom, tiling and heating upgrades we quote for.",
+  "note": "Illustrative examples. Every project is quoted individually after a visit.",
+  "items": [
+    {
+      "title": "Family bathroom refit",
+      "text": "Tired tiles and a cracked bath panel replaced with large grey tiles, a shower bath, oak vanity and black fittings.",
+      "categories": [
+        "bathroom",
+        "tiling"
+      ],
+      "before": "/images/ideas/bath-grey-before.jpg",
+      "beforeAlt": "Before: dated bathroom with white wall tiles, a cracked bath panel and stained vinyl floor",
+      "after": "/images/ideas/bath-grey-after.jpg",
+      "afterAlt": "After: bathroom with large grey tiles, glass bath screen, oak vanity unit and black shower"
+    },
+    {
+      "title": "Walk-in shower conversion",
+      "text": "The bath swapped for a walk-in shower, with a feature wall, terrazzo-effect floor tiles and a floating vanity.",
+      "categories": [
+        "bathroom",
+        "tiling"
+      ],
+      "before": "/images/ideas/bath-walkin-before.jpg",
+      "beforeAlt": "Before: bathroom with a P-shaped bath, pedestal basin and grey floor tiles",
+      "after": "/images/ideas/bath-walkin-after.jpg",
+      "afterAlt": "After: walk-in shower with a fluted wood-effect feature wall, lit niche, terrazzo-effect floor and floating vanity"
+    },
+    {
+      "title": "Compact shower room",
+      "text": "A cubicle and electric shower replaced with a walk-in glass screen, green feature tiles and a wall-hung toilet.",
+      "categories": [
+        "bathroom",
+        "tiling"
+      ],
+      "before": "/images/ideas/shower-room-before.jpg",
+      "beforeAlt": "Before: small shower room with an enclosed cubicle and electric shower under a skylight",
+      "after": "/images/ideas/shower-room-after.jpg",
+      "afterAlt": "After: shower room with green feature tiles, fluted glass screen, oak vanity and lit mirror"
+    },
+    {
+      "title": "Herringbone floor bathroom",
+      "text": "Painted walls and peeling vinyl replaced with sage wall tiles, a herringbone tiled floor and a wall-hung vanity.",
+      "categories": [
+        "bathroom",
+        "tiling"
+      ],
+      "before": "/images/ideas/bath-herringbone-before.jpg",
+      "beforeAlt": "Before: bathroom with painted walls, pedestal basin and peeling vinyl floor",
+      "after": "/images/ideas/bath-herringbone-after.jpg",
+      "afterAlt": "After: bathroom with sage vertical wall tiles, herringbone tiled floor and wall-hung vanity"
+    },
+    {
+      "title": "Kitchen wall tiling",
+      "text": "Banded tiles replaced with glazed vertical tiles across the whole back wall.",
+      "categories": [
+        "tiling"
+      ],
+      "before": "/images/ideas/kitchen-splashback-before.jpg",
+      "beforeAlt": "Before: kitchen with banded grey and white wall tiles",
+      "after": "/images/ideas/kitchen-splashback-after.jpg",
+      "afterAlt": "After: kitchen with glazed vertical tiles across the whole back wall"
+    },
+    {
+      "title": "Designer radiator",
+      "text": "A rusting panel radiator replaced with a flat-panel designer radiator and new valves.",
+      "categories": [
+        "heating"
+      ],
+      "before": "/images/ideas/radiator-designer-before.jpg",
+      "beforeAlt": "Before: old panel radiator with rust marks",
+      "after": "/images/ideas/radiator-designer-after.jpg",
+      "afterAlt": "After: white flat-panel designer radiator with new valves"
+    },
+    {
+      "title": "Anthracite column radiator",
+      "text": "A tired panel radiator swapped for a modern anthracite column radiator with matching valves.",
+      "categories": [
+        "heating"
+      ],
+      "before": "/images/ideas/radiator-anthracite-before.jpg",
+      "beforeAlt": "Before: tired white panel radiator",
+      "after": "/images/ideas/radiator-anthracite-after.jpg",
+      "afterAlt": "After: anthracite column radiator with matching valves"
+    },
+    {
+      "title": "Vertical radiator",
+      "text": "A wide panel radiator replaced with a tall vertical radiator, freeing up wall space.",
+      "categories": [
+        "heating"
+      ],
+      "before": "/images/ideas/radiator-vertical-before.jpg",
+      "beforeAlt": "Before: wide panel radiator under a bedroom window",
+      "after": "/images/ideas/radiator-vertical-after.jpg",
+      "afterAlt": "After: tall white vertical radiator beside the window"
+    }
+  ]
+}

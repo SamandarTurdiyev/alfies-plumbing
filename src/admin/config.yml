@@ -1,0 +1,304 @@
+# Admin panel (Decap CMS) for Alfie's Plumbing & Drains.
+# Every change saved here is committed to GitHub, and Netlify rebuilds the site.
+
+backend:
+  name: github
+  repo: OWNER/REPO          # <- replaced with the real GitHub repository
+  branch: main
+
+# For testing on your own computer: run `npm run cms` and `npm start`,
+# then open http://localhost:8080/admin/
+local_backend: true
+
+site_url: /
+display_url: /
+logo_url: /favicon.svg
+
+media_folder: src/images/uploads
+public_folder: /images/uploads
+
+# Reusable field definitions
+icon_options: &icons
+  - { label: "Phone", value: "phone" }
+  - { label: "Check mark", value: "check" }
+  - { label: "Arrow", value: "arrow" }
+  - { label: "Star", value: "star" }
+  - { label: "Clock", value: "clock" }
+  - { label: "Pound (£)", value: "pound" }
+  - { label: "Shield", value: "shield" }
+  - { label: "Van", value: "van" }
+  - { label: "Sink", value: "sink" }
+  - { label: "Toilet", value: "toilet" }
+  - { label: "Shower", value: "shower" }
+  - { label: "Drain", value: "drain" }
+  - { label: "Water jet", value: "jet" }
+  - { label: "Camera", value: "camera" }
+  - { label: "Roots", value: "root" }
+  - { label: "Slow drain", value: "slow" }
+  - { label: "Sound", value: "sound" }
+  - { label: "Smell", value: "smell" }
+  - { label: "Water rising", value: "up" }
+  - { label: "Water drop", value: "drop" }
+  - { label: "Radiator", value: "radiator" }
+  - { label: "Bath", value: "bath" }
+  - { label: "Tiles", value: "tile" }
+
+collections:
+  - name: content
+    label: "Website content"
+    format: json
+    editor: { preview: false }
+    files:
+
+      - name: settings
+        label: "1. Business details & settings"
+        file: src/_data/settings.json
+        fields:
+          - { name: phoneDisplay, label: "Phone number (as shown on the site)", widget: string, hint: "e.g. 020 7946 0123" }
+          - { name: phoneTel, label: "Phone number for calling (digits only)", widget: string, hint: "e.g. 02079460123 — used for the click-to-call buttons" }
+          - { name: email, label: "Email", widget: string }
+          - { name: hours, label: "Opening hours", widget: string }
+          - { name: statusText, label: "Top bar text", widget: string }
+          - { name: businessName, label: "Business name", widget: string }
+          - { name: wordmarkName, label: "Logo: script word", widget: string }
+          - { name: wordmarkCaps, label: "Logo: small capitals line", widget: string }
+          - { name: pageTitle, label: "Browser tab title (SEO)", widget: string }
+          - { name: metaDescription, label: "Google description (SEO)", widget: text }
+          - { name: companyLegalName, label: "Company legal name", widget: string }
+          - { name: companyNumber, label: "Company number", widget: string }
+          - { name: registeredAddress, label: "Registered address", widget: string }
+          - { name: insuranceCover, label: "Public liability insurance (Terms page)", widget: string }
+          - { name: businessPaymentDays, label: "Business invoice payment days (Terms page)", widget: string }
+          - { name: copyrightYear, label: "Copyright year", widget: string }
+          - { name: previewMode, label: "Preview mode", widget: boolean, hint: "ON: the booking form does not send and the 'Preview' note shows at the bottom. Turn OFF when the real details are in and the site is live." }
+          - { name: previewNote, label: "Preview note text", widget: string }
+
+      - name: hero
+        label: "2. Top of page (hero) & booking form"
+        file: src/_data/hero.json
+        fields:
+          - { name: kicker, label: "Small yellow line", widget: string }
+          - { name: title, label: "Main heading", widget: string }
+          - { name: highlight, label: "Highlighted end of heading (yellow)", widget: string, required: false }
+          - { name: subtitle, label: "Text under heading", widget: text }
+          - { name: secondaryButton, label: "Second button text", widget: string }
+          - name: ticks
+            label: "Tick list"
+            widget: list
+            summary: "{{fields.text}}"
+            fields:
+              - { name: icon, label: "Icon", widget: select, options: *icons, default: "check" }
+              - { name: text, label: "Text", widget: string }
+          - name: form
+            label: "Booking form"
+            widget: object
+            fields:
+              - { name: title, label: "Form heading", widget: string }
+              - { name: lead, label: "Form intro", widget: string }
+              - { name: needLabel, label: "Question above options", widget: string }
+              - name: needs
+                label: "Options"
+                widget: list
+                summary: "{{fields.label}}"
+                fields:
+                  - { name: label, label: "Button text", widget: string }
+                  - { name: value, label: "What you receive in the enquiry", widget: string }
+              - { name: button, label: "Submit button text", widget: string }
+              - { name: previewMessage, label: "Message shown in preview mode", widget: string }
+              - { name: smallPrint, label: "Small print under the button", widget: string }
+
+      - name: promises
+        label: "3. Promises strip"
+        file: src/_data/promises.json
+        fields:
+          - name: items
+            label: "Promises"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: icon, label: "Icon", widget: select, options: *icons }
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Text", widget: text }
+
+      - name: services
+        label: "4. Services"
+        file: src/_data/services.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - { name: lede, label: "Intro", widget: text }
+          - name: items
+            label: "Service cards"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: icon, label: "Icon", widget: select, options: *icons }
+              - { name: urgent, label: "Dark 'emergency' style", widget: boolean, default: false }
+              - { name: badge, label: "Badge (e.g. 24/7)", widget: string, required: false }
+              - { name: text, label: "Short description", widget: text }
+              - { name: points, label: "Bullet points", widget: list, field: { name: point, label: "Point", widget: string } }
+              - { name: linkText, label: "Link text", widget: string }
+              - { name: linkTarget, label: "Link goes to", widget: select, options: [ { label: "Call the phone number", value: "phone" }, { label: "Booking form", value: "form" } ], default: "form" }
+
+      - name: ideas
+        label: "5. Before & after examples (slider)"
+        file: src/_data/ideas.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: badge, label: "Dashed badge", widget: string, required: false }
+          - { name: title, label: "Heading", widget: string }
+          - { name: lede, label: "Intro", widget: text }
+          - name: items
+            label: "Examples"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Description", widget: text }
+              - { name: categories, label: "Filter categories", widget: select, multiple: true, options: [ { label: "Bathrooms", value: "bathroom" }, { label: "Tiling", value: "tiling" }, { label: "Heating", value: "heating" } ] }
+              - { name: before, label: "BEFORE photo", widget: image, hint: "Portrait photo works best (4:5)" }
+              - { name: beforeAlt, label: "Before photo description (for Google & accessibility)", widget: string }
+              - { name: after, label: "AFTER photo", widget: image, hint: "Same size and angle as the before photo" }
+              - { name: afterAlt, label: "After photo description", widget: string }
+          - { name: note, label: "Note under examples", widget: string, required: false }
+
+      - name: jobs
+        label: "6. Recent jobs & photo galleries"
+        file: src/_data/jobs.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - { name: lede, label: "Intro", widget: text }
+          - name: items
+            label: "Jobs"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: tag, label: "Small label (place · type)", widget: string }
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Story", widget: text }
+              - { name: tipLabel, label: "Tip: bold start", widget: string, required: false }
+              - { name: tip, label: "Tip: rest of text", widget: string, required: false }
+              - name: photos
+                label: "Photos (2 or 3)"
+                widget: list
+                min: 1
+                max: 3
+                summary: "{{fields.caption}}"
+                fields:
+                  - { name: image, label: "Photo", widget: image, hint: "Portrait photo works best (3:4)" }
+                  - { name: alt, label: "Photo description", widget: string }
+                  - { name: caption, label: "Label (e.g. 1 · Before)", widget: string }
+          - name: callouts
+            label: "Photo cards groups"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Group heading", widget: string }
+              - name: items
+                label: "Cards"
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: image, label: "Photo", widget: image }
+                  - { name: alt, label: "Photo description", widget: string }
+                  - { name: title, label: "Title", widget: string }
+                  - { name: service, label: "Service (blue text)", widget: string }
+          - { name: ctaText, label: "Text before the call button", widget: string }
+
+      - name: pricing
+        label: "7. Pricing"
+        file: src/_data/pricing.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - { name: lede, label: "Intro", widget: text }
+          - name: renovation
+            label: "Bathrooms & tiling box"
+            widget: object
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Text", widget: text }
+              - { name: steps, label: "Steps", widget: list, field: { name: step, label: "Step", widget: string } }
+              - { name: button, label: "Button text", widget: string }
+          - name: emergency
+            label: "Emergencies box (dark)"
+            widget: object
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: feeLabel, label: "Fee label", widget: string }
+              - { name: fee, label: "Fee (e.g. £47)", widget: string }
+              - { name: feeNote, label: "Fee note", widget: text }
+              - { name: steps, label: "Steps", widget: list, field: { name: step, label: "Step", widget: string } }
+              - { name: button, label: "Button text", widget: string }
+
+      - name: signs
+        label: "8. Warning signs"
+        file: src/_data/signs.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - { name: lede, label: "Intro", widget: text }
+          - name: items
+            label: "Signs"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: icon, label: "Icon", widget: select, options: *icons }
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Text", widget: text }
+          - { name: ctaText, label: "Text before the call button", widget: string }
+
+      - name: steps
+        label: "9. How it works"
+        file: src/_data/steps.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - name: items
+            label: "Steps"
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Title", widget: string }
+              - { name: text, label: "Text", widget: text }
+
+      - name: faq
+        label: "10. FAQ"
+        file: src/_data/faq.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - name: items
+            label: "Questions"
+            widget: list
+            summary: "{{fields.question}}"
+            fields:
+              - { name: question, label: "Question", widget: string }
+              - { name: answer, label: "Answer", widget: text }
+
+      - name: closing
+        label: "11. Final call-to-action & footer"
+        file: src/_data/closing.json
+        fields:
+          - name: final
+            label: "Yellow call-to-action band"
+            widget: object
+            fields:
+              - { name: title, label: "Heading", widget: string }
+              - { name: text, label: "Text", widget: text }
+              - { name: callButton, label: "Call button text", widget: string }
+              - { name: quoteButton, label: "Quote button text", widget: string }
+          - name: footer
+            label: "Footer"
+            widget: object
+            fields:
+              - { name: about, label: "About text", widget: text }
+              - { name: services, label: "Services list", widget: list, field: { name: service, label: "Service", widget: string } }
+          - name: callbar
+            label: "Mobile bottom bar"
+            widget: object
+            fields:
+              - { name: callButton, label: "Call button text", widget: string }
+              - { name: visitButton, label: "Visit button text", widget: string }

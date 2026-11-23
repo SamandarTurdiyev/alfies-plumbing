@@ -1,0 +1,17 @@
+{
+  "eyebrow": "FAQ",
+  "title": "Questions people ask us",
+  "items": [
+    { "question": "How quickly can you get here?", "answer": "We aim to be with you the same day, and often within the hour for urgent jobs. You'll get an arrival time on the phone before we set off." },
+    { "question": "Do you charge a call-out fee?", "answer": "Yes. Call-outs start from just £47, depending on how urgent the job is. We tell you the exact fee on the phone before we set off, so there are no surprises. The call-out fee is payable once our plumber has attended, whether or not you go ahead with the work." },
+    { "question": "How much will the job cost?", "answer": "Every blockage is different, so we don't guess over the phone. Our plumber checks the problem, explains it, and agrees a price with you before starting any work. Nothing is added without your OK." },
+    { "question": "Can I cancel or change my booking?", "answer": "Yes, free of charge up to 2 hours before your appointment. If you cancel within 2 hours of the appointment, or once our plumber is on the way, there's a £45 cancellation fee." },
+    { "question": "What if the pipe is hidden in a wall or under a floor?", "answer": "Sometimes the only way to reach a blockage is to open up a wall, floor or the ground. We'll always explain what's needed and get your agreement before we start. Repairing the opening afterwards isn't included unless we agree it with you in writing." },
+    { "question": "Do you do bathroom renovations and tiling?", "answer": "Yes. We fit complete bathrooms and shower rooms, and tile floors, kitchen splashbacks and walls. We visit, measure up and give you a written quote for the whole job before anything starts." },
+    { "question": "How long does a bathroom renovation take?", "answer": "It depends on the size of the room and the work involved. Your quote includes a start date and how long the work will take, so you can plan around it." },
+    { "question": "What heating work do you do?", "answer": "We repair cold, leaking and noisy radiators, fit new radiators and valves, repair central heating pipework, and carry out power flushing and underfloor heating work." },
+    { "question": "What causes blocked drains?", "answer": "Mostly wet wipes, cooking fat, hair and food waste. Outside, it's often tree roots, leaves and silt. Wipes are the big one: even \"flushable\" ones don't break down in time." },
+    { "question": "Do you work for landlords, letting agents and businesses?", "answer": "Yes. We look after rental properties, restaurants, shops and offices, with invoices and camera reports sent straight to whoever needs them." },
+    { "question": "Will my insurance cover it?", "answer": "Many home insurance policies cover damaged drains, but not simple blockages. Our CCTV report gives your insurer the evidence they ask for." }
+  ]
+}

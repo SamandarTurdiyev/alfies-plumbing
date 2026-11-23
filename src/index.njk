@@ -1,0 +1,317 @@
+---
+permalink: /index.html
+---
+{%- set s = settings -%}
+{%- set tel = "tel:" + s.phoneTel -%}
+{%- macro icon(name) -%}<svg class="i"><use href="#i-{{ name }}"/></svg>{%- endmacro -%}
+{%- macro wordmark() -%}<span class="wordmark"><span class="name">{{ s.wordmarkName }}</span><svg aria-hidden="true"><use href="#swoosh"/></svg><span class="caps">{{ s.wordmarkCaps }}</span></span>{%- endmacro -%}
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ s.pageTitle }}</title>
+<meta name="description" content="{{ s.metaDescription }}">
+{%- if not s.previewMode %}
+<meta name="site-live" content="true">
+{%- endif %}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=IBM+Plex+Mono&family=Yellowtail&display=swap">
+<link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+
+{% include "icons.njk" %}
+
+<div class="status">
+  <div class="wrap">
+    <span><i class="live" aria-hidden="true"></i>{{ s.statusText }}</span>
+    <a href="{{ tel }}">Call {{ s.phoneDisplay }}</a>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#top" id="top" aria-label="{{ s.businessName }}, home">
+      {{ wordmark() }}
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#jobs">Recent jobs</a>
+      <a href="#prices">Pricing</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-call head-call" href="{{ tel }}">{{ icon("phone") }}<span>{{ s.phoneDisplay }}</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div>
+        <p class="kicker">{{ hero.kicker }}</p>
+        <h1 id="hero-h">{{ hero.title }} {% if hero.highlight %}<em>{{ hero.highlight }}</em>{% endif %}</h1>
+        <p class="hero-sub">{{ hero.subtitle }}</p>
+        <div class="cta-row">
+          <a class="btn btn-call btn-big" href="{{ tel }}">{{ icon("phone") }}Call {{ s.phoneDisplay }}</a>
+          <a class="btn btn-outline-light btn-big" href="#prices">{{ hero.secondaryButton }}</a>
+        </div>
+        <ul class="ticks-row">
+          {%- for t in hero.ticks %}
+          <li>{{ icon(t.icon) }}{{ t.text }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+
+      <form class="quote" id="quote" name="callback" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="quote-h">
+        <input type="hidden" name="form-name" value="callback">
+        <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+        <h2 id="quote-h">{{ hero.form.title }}</h2>
+        <p class="lead">{{ hero.form.lead }}</p>
+        <fieldset>
+          <legend>{{ hero.form.needLabel }}</legend>
+          <div class="chips">
+            {%- for n in hero.form.needs %}
+            <label class="chip"><input type="radio" id="n-{{ loop.index }}" name="need" value="{{ n.value or n.label }}"{% if loop.first %} checked{% endif %}>{{ n.label }}</label>
+            {%- endfor %}
+          </div>
+        </fieldset>
+        <div class="field-row">
+          <div class="field"><label for="q-post">Postcode</label><input type="text" id="q-post" name="postcode" autocomplete="postal-code" required></div>
+          <div class="field"><label for="q-phone">Phone</label><input type="tel" id="q-phone" name="phone" autocomplete="tel" required></div>
+        </div>
+        <button class="btn btn-navy btn-block btn-big" type="submit">{{ hero.form.button }} {{ icon("arrow") }}</button>
+        <p class="form-msg" id="form-msg" role="status" hidden>{{ hero.form.previewMessage }}</p>
+        <small>{{ hero.form.smallPrint }} <a href="/privacy.html">Privacy policy</a></small>
+      </form>
+    </div>
+  </section>
+
+  <section class="promises" aria-label="Our promises">
+    <div class="wrap">
+      {%- for p in promises.items %}
+      <div class="promise"><span class="ico">{{ icon(p.icon) }}</span><h3>{{ p.title }}</h3><p>{{ p.text }}</p></div>
+      {%- endfor %}
+    </div>
+  </section>
+
+  <section class="sec" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">{{ services.eyebrow }}</p>
+        <h2 id="services-h">{{ services.title }}</h2>
+        <p class="lede">{{ services.lede }}</p>
+      </div>
+      <div class="pillars">
+        {%- for sv in services.items %}
+        <article class="pillar{% if sv.urgent %} urgent{% endif %}">
+          <div class="pillar-top"><span class="ico">{{ icon(sv.icon) }}</span>{% if sv.badge %}<span class="badge">{% if sv.urgent %}<i class="live" aria-hidden="true"></i>{% endif %}{{ sv.badge }}</span>{% endif %}</div>
+          <h3>{{ sv.title }}</h3>
+          <p>{{ sv.text }}</p>
+          <ul class="ticks">
+            {%- for pt in sv.points %}
+            <li>{{ icon("check") }}{{ pt }}</li>
+            {%- endfor %}
+          </ul>
+          <a class="more" href="{% if sv.linkTarget == 'phone' %}{{ tel }}{% else %}#quote{% endif %}">{{ sv.linkText }} {{ icon("arrow") }}</a>
+        </article>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-rule" id="ideas" aria-labelledby="ideas-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">{{ ideas.eyebrow }}{% if ideas.badge %} <span class="sample">{{ ideas.badge }}</span>{% endif %}</p>
+        <h2 id="ideas-h">{{ ideas.title }}</h2>
+        <p class="lede">{{ ideas.lede }}</p>
+      </div>
+      <div class="idea-filters" role="group" aria-label="Filter examples">
+        <button type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
+        <button type="button" id="f-bath" data-f="bathroom" aria-pressed="false">Bathrooms</button>
+        <button type="button" id="f-tile" data-f="tiling" aria-pressed="false">Tiling</button>
+        <button type="button" id="f-heat" data-f="heating" aria-pressed="false">Heating</button>
+      </div>
+      <div class="idea-grid">
+        {%- for it in ideas.items %}
+        <figure class="idea-card" data-cat="{{ it.categories | join(' ') }}">
+          <div class="ba">
+            <img class="before" src="{{ it.before }}" width="600" height="750" alt="{{ it.beforeAlt }}" loading="lazy">
+            <img class="after" src="{{ it.after }}" width="600" height="750" alt="{{ it.afterAlt }}" loading="lazy">
+            <span class="ba-tag l">Before</span><span class="ba-tag r">After</span>
+            <span class="ba-line"><span class="ba-knob">{{ icon("drag") }}</span></span>
+            <input class="ba-range" type="range" id="r-idea-{{ loop.index }}" min="0" max="100" value="50" aria-label="Compare before and after: {{ it.title }}">
+          </div>
+          <figcaption><h3>{{ it.title }}</h3><p>{{ it.text }}</p></figcaption>
+        </figure>
+        {%- endfor %}
+      </div>
+      {%- if ideas.note %}
+      <p class="idea-note">{{ ideas.note }}</p>
+      {%- endif %}
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="jobs" aria-labelledby="jobs-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">{{ jobs.eyebrow }}</p>
+        <h2 id="jobs-h">{{ jobs.title }}</h2>
+        <p class="lede">{{ jobs.lede }}</p>
+      </div>
+      <div class="jobs">
+        {%- for j in jobs.items %}
+        <article class="job">
+          <div class="job-text">
+            <p class="job-tag">{{ j.tag }}</p>
+            <h3>{{ j.title }}</h3>
+            <p>{{ j.text }}</p>
+            {%- if j.tip or j.tipLabel %}
+            <p class="job-tip">{% if j.tipLabel %}<b>{{ j.tipLabel }}</b> {% endif %}{{ j.tip }}</p>
+            {%- endif %}
+          </div>
+          <div class="strip{% if j.photos.length == 2 %} two{% endif %}">
+            {%- for ph in j.photos %}
+            <figure class="shot {% if loop.first %}s1{% elif loop.last %}s3{% else %}s2{% endif %}"><img src="{{ ph.image }}" width="600" height="800" alt="{{ ph.alt }}" loading="lazy">{% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}</figure>
+            {%- endfor %}
+          </div>
+        </article>
+        {%- endfor %}
+      </div>
+      {%- for group in jobs.callouts %}
+
+      <h3 class="callouts-h">{{ group.title }}</h3>
+      <div class="callouts">
+        {%- for c in group.items %}
+        <figure class="callout"><img src="{{ c.image }}" width="600" height="800" alt="{{ c.alt }}" loading="lazy"><figcaption><b>{{ c.title }}</b><span>{{ c.service }}</span></figcaption></figure>
+        {%- endfor %}
+      </div>
+      {%- endfor %}
+      <div class="signs-cta">{{ jobs.ctaText }} <a class="btn btn-navy" href="{{ tel }}">{{ icon("phone") }}Call {{ s.phoneDisplay }}</a></div>
+    </div>
+  </section>
+
+  <section class="sec" id="prices" aria-labelledby="prices-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">{{ pricing.eyebrow }}</p>
+        <h2 id="prices-h">{{ pricing.title }}</h2>
+        <p class="lede">{{ pricing.lede }}</p>
+      </div>
+      <div class="prices">
+        <div class="reno">
+          <h3>{{ pricing.renovation.title }}</h3>
+          <p>{{ pricing.renovation.text }}</p>
+          <ol class="rsteps">
+            {%- for st in pricing.renovation.steps %}
+            <li>{{ st }}</li>
+            {%- endfor %}
+          </ol>
+          <a class="btn btn-navy" href="#quote">{{ pricing.renovation.button }}</a>
+        </div>
+        <aside class="included">
+          <h3>{{ pricing.emergency.title }}</h3>
+          <div class="fee"><small>{{ pricing.emergency.feeLabel }}</small><b>{{ pricing.emergency.fee }}</b><span>{{ pricing.emergency.feeNote }}</span></div>
+          <ol class="psteps">
+            {%- for st in pricing.emergency.steps %}
+            <li>{{ st }}</li>
+            {%- endfor %}
+          </ol>
+          <a class="btn btn-call btn-block" href="{{ tel }}">{{ icon("phone") }}{{ pricing.emergency.button }}</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="signs" aria-labelledby="signs-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">{{ signs.eyebrow }}</p>
+        <h2 id="signs-h">{{ signs.title }}</h2>
+        <p class="lede">{{ signs.lede }}</p>
+      </div>
+      <div class="signs">
+        {%- for sg in signs.items %}
+        <div class="sign">{{ icon(sg.icon) }}<h3>{{ sg.title }}</h3><p>{{ sg.text }}</p></div>
+        {%- endfor %}
+      </div>
+      <div class="signs-cta">{{ signs.ctaText }} <a class="btn btn-navy" href="{{ tel }}">{{ icon("phone") }}{{ s.phoneDisplay }}</a></div>
+    </div>
+  </section>
+
+  <section class="sec" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">{{ steps.eyebrow }}</p>
+        <h2 id="how-h">{{ steps.title }}</h2>
+      </div>
+      <ol class="steps">
+        {%- for st in steps.items %}
+        <li><h3>{{ st.title }}</h3><p>{{ st.text }}</p></li>
+        {%- endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">{{ faq.eyebrow }}</p>
+        <h2 id="faq-h">{{ faq.title }}</h2>
+      </div>
+      <div class="faq">
+        {%- for q in faq.items %}
+        <details{% if loop.first %} open{% endif %}><summary>{{ q.question }}</summary><p>{{ q.answer }}</p></details>
+        {%- endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="final-h">
+    <div class="wrap">
+      <div>
+        <h2 id="final-h">{{ closing.final.title }}</h2>
+        <p>{{ closing.final.text }}</p>
+      </div>
+      <div>
+        <a class="phone" href="{{ tel }}">{{ s.phoneDisplay }}</a>
+        <div class="cta-row" style="margin-top:0">
+          <a class="btn btn-navy btn-big" href="{{ tel }}">{{ icon("phone") }}{{ closing.final.callButton }}</a>
+          <a class="btn btn-outline-navy btn-big" href="#quote">{{ closing.final.quoteButton }}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot on-dark">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <a class="logo" href="#top" aria-label="Back to top">{{ wordmark() }}</a>
+        <p class="about">{{ closing.footer.about }}</p>
+      </div>
+      <div><h3>Services</h3><ul>{% for f in closing.footer.services %}<li><a href="#services">{{ f }}</a></li>{% endfor %}</ul></div>
+      <div><h3>Help</h3><ul><li><a href="#jobs">Recent jobs</a></li><li><a href="#signs">Signs of a blockage</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li>{{ s.phoneDisplay }}</li><li>{{ s.email }}</li><li>{{ s.hours }}</li></ul></div>
+    </div>
+    <div class="legal">© {{ s.copyrightYear }} {{ s.businessName }}. {{ s.businessName }} is a trading name of {{ s.companyLegalName }}, registered in England and Wales, company no. {{ s.companyNumber }}. Registered office: {{ s.registeredAddress }}.</div>
+  </div>
+</footer>
+{%- if s.previewMode and s.previewNote %}
+
+<p class="preview-note">{{ s.previewNote }}</p>
+{%- endif %}
+
+<div class="callbar" role="region" aria-label="Quick contact">
+  <a class="btn btn-call" href="{{ tel }}">{{ icon("phone") }}{{ closing.callbar.callButton }}</a>
+  <a class="btn btn-outline-light" href="#quote">{{ closing.callbar.visitButton }}</a>
+</div>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

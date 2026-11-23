@@ -1,0 +1,10 @@
+{
+  "eyebrow": "How it works",
+  "title": "From your call to a job well done",
+  "items": [
+    { "title": "Call or send a photo", "text": "Tell us what's wrong, or what you'd like done. A photo helps us bring the right kit." },
+    { "title": "Visit booked", "text": "For emergencies, we confirm the call-out fee and arrival time. For renovations, we book a time to measure up." },
+    { "title": "Price agreed first", "text": "We look at the job, agree the price with you, then get to work." },
+    { "title": "Finish, tidy and pay", "text": "We test everything, clean up, and you pay once the job's done." }
+  ]
+}

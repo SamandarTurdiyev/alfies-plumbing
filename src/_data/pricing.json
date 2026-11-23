@@ -1,0 +1,29 @@
+{
+  "eyebrow": "Pricing",
+  "title": "You'll know the price before we pick up a tool",
+  "lede": "Every job is different, so we never guess a price over the phone. We look at the work first, then agree a fair price for the scope of work before anything starts.",
+  "renovation": {
+    "title": "Bathrooms and tiling",
+    "text": "For renovation and tiling projects, you get a written quote for the whole job.",
+    "steps": [
+      "We visit, measure up and talk through what you'd like.",
+      "You get a written quote based on the full scope of work.",
+      "Nothing starts until you've agreed the quote and a start date.",
+      "Any change is priced and agreed with you before we do it."
+    ],
+    "button": "Book a quote visit"
+  },
+  "emergency": {
+    "title": "Emergencies and repairs",
+    "feeLabel": "Call-out from",
+    "fee": "£47",
+    "feeNote": "Depends on how urgent the job is. We confirm the exact fee on the phone before we set off.",
+    "steps": [
+      "Our plumber checks the problem and explains what's causing it.",
+      "You get a clear price for the work needed, before we start.",
+      "You decide. No pressure and no hidden extras.",
+      "We fix it, test it and tidy up. Pay when the job's done."
+    ],
+    "button": "Book a plumber"
+  }
+}

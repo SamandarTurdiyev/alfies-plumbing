@@ -1,0 +1,8 @@
+{
+  "items": [
+    { "icon": "clock", "title": "Same-day emergencies", "text": "Book before 4pm and we're with you today, weekends included." },
+    { "icon": "pound", "title": "Price agreed first", "text": "Our plumber checks the job and agrees the price with you before starting." },
+    { "icon": "shield", "title": "No hidden extras", "text": "Nothing is added to your bill without asking you first." },
+    { "icon": "van", "title": "One local team", "text": "Plumbing, heating, bathrooms and tiling, without juggling different trades." }
+  ]
+}

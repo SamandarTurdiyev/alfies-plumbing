@@ -1,0 +1,47 @@
+{
+  "eyebrow": "Services",
+  "title": "Everything your home's water and heating needs",
+  "lede": "From a midnight blocked toilet to a brand-new bathroom, it's the same local team, and the same honest pricing.",
+  "items": [
+    {
+      "icon": "drop",
+      "urgent": true,
+      "badge": "24/7",
+      "title": "Emergency plumbing and drains",
+      "text": "Fast help when water won't go where it should, day or night.",
+      "points": ["Blocked sinks, toilets, showers and baths", "Outside drains, gullies and manholes", "High-pressure drain jetting", "CCTV drain surveys", "Leaks and burst pipes"],
+      "linkText": "Call now",
+      "linkTarget": "phone"
+    },
+    {
+      "icon": "radiator",
+      "urgent": false,
+      "badge": "",
+      "title": "Heating",
+      "text": "Keep every room warm, with radiators and pipework that work properly.",
+      "points": ["Cold, leaking or noisy radiators", "New and replacement radiators", "Central heating pipework repairs", "Power flushing", "Radiator valves and underfloor heating"],
+      "linkText": "Book a heating visit",
+      "linkTarget": "form"
+    },
+    {
+      "icon": "bath",
+      "urgent": false,
+      "badge": "",
+      "title": "Bathroom renovations",
+      "text": "Complete bathrooms, planned, plumbed and finished by one team.",
+      "points": ["Full bathroom refits", "Shower rooms and walk-in showers", "New suites, vanity units and fittings", "All plumbing and pipework included", "Wall and floor tiling"],
+      "linkText": "Get a bathroom quote",
+      "linkTarget": "form"
+    },
+    {
+      "icon": "tile",
+      "urgent": false,
+      "badge": "",
+      "title": "Tiling",
+      "text": "Clean lines and level floors, in kitchens, bathrooms and hallways.",
+      "points": ["Floor tiling", "Kitchen splashbacks and walls", "Bathroom walls and floors", "Porcelain, ceramic and natural stone", "Old tiles removed, surfaces prepared"],
+      "linkText": "Get a tiling quote",
+      "linkTarget": "form"
+    }
+  ]
+}

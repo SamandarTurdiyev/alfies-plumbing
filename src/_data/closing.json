@@ -1,0 +1,16 @@
+{
+  "final": {
+    "title": "Emergency right now? Planning a new bathroom?",
+    "text": "We answer emergencies 24/7, and we're happy to quote for heating, bathrooms and tiling.",
+    "callButton": "Call a plumber",
+    "quoteButton": "Book a quote visit"
+  },
+  "footer": {
+    "about": "Your local plumbers for emergencies, heating, bathroom renovations and tiling. Fast, honest work for homes, landlords and businesses.",
+    "services": ["Emergency plumbing", "Blocked drains and jetting", "CCTV drain surveys", "Heating repairs", "Bathroom renovations", "Floor tiling", "Kitchen tiling"]
+  },
+  "callbar": {
+    "callButton": "Call now",
+    "visitButton": "Book a visit"
+  }
+}
