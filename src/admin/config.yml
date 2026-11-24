@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: OWNER/REPO          # <- replaced with the real GitHub repository
+  repo: SamandarTurdiyev/alfies-plumbing
   branch: main
 
 # For testing on your own computer: run `npm run cms` and `npm start`,
