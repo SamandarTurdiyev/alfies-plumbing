@@ -1,0 +1,10 @@
+---
+permalink: /robots.txt
+eleventyExcludeFromCollections: true
+---
+{%- set base = seo.siteUrl | trimSlash -%}
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: {{ base }}/sitemap.xml

@@ -1,0 +1,21 @@
+{#- Shared SEO tags. Expects `canonicalPath` and `pageTitleFull` to be set. -#}
+{%- set base = seo.siteUrl | trimSlash -%}
+<link rel="canonical" href="{{ base }}{{ canonicalPath }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ settings.businessName }}">
+<meta property="og:title" content="{{ pageTitleFull }}">
+{%- if pageDescription %}
+<meta property="og:description" content="{{ pageDescription }}">
+{%- endif %}
+<meta property="og:url" content="{{ base }}{{ canonicalPath }}">
+<meta property="og:locale" content="en_GB">
+{%- if seo.ogImage %}
+<meta property="og:image" content="{{ base }}{{ seo.ogImage }}">
+<meta name="twitter:card" content="summary_large_image">
+{%- endif %}
+{%- if seo.googleVerification %}
+<meta name="google-site-verification" content="{{ seo.googleVerification }}">
+{%- endif %}
+{%- if seo.bingVerification %}
+<meta name="msvalidate.01" content="{{ seo.bingVerification }}">
+{%- endif %}

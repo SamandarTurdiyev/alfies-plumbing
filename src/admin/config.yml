@@ -302,3 +302,18 @@ collections:
             fields:
               - { name: callButton, label: "Call button text", widget: string }
               - { name: visitButton, label: "Visit button text", widget: string }
+
+      - name: seo
+        label: "12. SEO (Google)"
+        file: src/_data/seo.json
+        fields:
+          - { name: siteUrl, label: "Website address", widget: string, hint: "e.g. https://alfiesplumbing.com — used for Google, sitemap and share previews" }
+          - { name: areaServed, label: "Areas you cover", widget: list, required: false, hint: "Towns or boroughs, one per item (e.g. Camden, Islington). Helps local search.", field: { name: area, label: "Area", widget: string } }
+          - { name: streetAddress, label: "Street address (optional)", widget: string, required: false }
+          - { name: addressLocality, label: "Town / city", widget: string, required: false }
+          - { name: postalCode, label: "Postcode", widget: string, required: false }
+          - { name: priceRange, label: "Price range", widget: select, options: ["£", "££", "£££"], default: "££" }
+          - { name: open24h, label: "Open 24 hours, 7 days", widget: boolean, default: true }
+          - { name: ogImage, label: "Share preview image (1200×630)", widget: image, required: false, hint: "Shown when the link is shared on WhatsApp, Facebook, Telegram" }
+          - { name: googleVerification, label: "Google Search Console code", widget: string, required: false, hint: "Only the content=\"...\" value from the HTML tag method" }
+          - { name: bingVerification, label: "Bing Webmaster code", widget: string, required: false }

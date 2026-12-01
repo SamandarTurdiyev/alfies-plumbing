@@ -15,6 +15,9 @@ permalink: /index.html
 {%- if not s.previewMode %}
 <meta name="site-live" content="true">
 {%- endif %}
+{%- set canonicalPath = "/" %}{% set pageTitleFull = s.pageTitle %}{% set pageDescription = s.metaDescription %}
+{% include "seo-head.njk" %}
+{% include "schema.njk" %}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -11,6 +11,10 @@
 {%- if noindex %}
 <meta name="robots" content="noindex">
 {%- endif %}
+{%- if not noindex %}
+{%- set canonicalPath = page.url %}{% set pageTitleFull = title + " | " + s.businessName %}{% set pageDescription = description %}
+{% include "seo-head.njk" %}
+{%- endif %}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
