@@ -6,8 +6,16 @@
     "quoteButton": "Book a quote visit"
   },
   "footer": {
-    "about": "Your local plumbers for emergencies, heating, bathroom renovations and tiling. Fast, honest work for homes, landlords and businesses.",
-    "services": ["Emergency plumbing", "Blocked drains and jetting", "CCTV drain surveys", "Heating repairs", "Bathroom renovations", "Floor tiling", "Kitchen tiling"]
+    "about": "Your local London plumbers for emergencies, heating, bathroom renovations and tiling. Fast, honest work for homes, landlords and businesses across every London borough.",
+    "services": [
+      "Emergency plumbing",
+      "Blocked drains and jetting",
+      "CCTV drain surveys",
+      "Heating repairs",
+      "Bathroom renovations",
+      "Floor tiling",
+      "Kitchen tiling"
+    ]
   },
   "callbar": {
     "callButton": "Call now",

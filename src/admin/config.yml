@@ -317,3 +317,19 @@ collections:
           - { name: ogImage, label: "Share preview image (1200×630)", widget: image, required: false, hint: "Shown when the link is shared on WhatsApp, Facebook, Telegram" }
           - { name: googleVerification, label: "Google Search Console code", widget: string, required: false, hint: "Only the content=\"...\" value from the HTML tag method" }
           - { name: bingVerification, label: "Bing Webmaster code", widget: string, required: false }
+
+      - name: areas
+        label: "13. Areas we cover (London)"
+        file: src/_data/areas.json
+        fields:
+          - { name: eyebrow, label: "Small label", widget: string }
+          - { name: title, label: "Heading", widget: string }
+          - { name: lede, label: "Intro", widget: text }
+          - name: groups
+            label: "Area groups"
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: "Group name (e.g. North London)", widget: string }
+              - { name: places, label: "Boroughs / neighbourhoods", widget: list, field: { name: place, label: "Place", widget: string } }
+          - { name: ctaText, label: "Text before the call button", widget: string }

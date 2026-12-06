@@ -1,0 +1,13 @@
+{
+  "eyebrow": "Areas we cover",
+  "title": "Plumbers across all of London",
+  "lede": "Our vans cover every London borough, day and night. Call with your postcode and we'll tell you when we can be there.",
+  "groups": [
+    { "name": "Central London", "places": ["City of London", "Westminster", "Camden", "Islington", "Kensington and Chelsea", "Lambeth", "Southwark"] },
+    { "name": "North London", "places": ["Barnet", "Brent", "Enfield", "Haringey", "Harrow"] },
+    { "name": "East London", "places": ["Hackney", "Tower Hamlets", "Newham", "Waltham Forest", "Redbridge", "Barking and Dagenham", "Havering"] },
+    { "name": "South London", "places": ["Wandsworth", "Lewisham", "Greenwich", "Bexley", "Bromley", "Croydon", "Sutton", "Merton", "Kingston upon Thames"] },
+    { "name": "West London", "places": ["Hammersmith and Fulham", "Ealing", "Hounslow", "Hillingdon", "Richmond upon Thames"] }
+  ],
+  "ctaText": "Not sure if we cover your street? Just ask."
+}

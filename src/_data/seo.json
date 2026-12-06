@@ -1,8 +1,10 @@
 {
   "siteUrl": "https://alfiesplumbing.com",
-  "areaServed": [],
+  "areaServed": [
+    "London"
+  ],
   "streetAddress": "",
-  "addressLocality": "",
+  "addressLocality": "London",
   "postalCode": "",
   "priceRange": "££",
   "open24h": true,

@@ -1,26 +1,56 @@
 {
   "kicker": "Emergencies · Drains · Heating · Bathrooms · Tiling",
-  "title": "Local plumbing, heating and bathrooms.",
+  "title": "London plumbing, heating and bathrooms.",
   "highlight": "Emergencies 24/7.",
-  "subtitle": "One local team for blocked drains, leaks and burst pipes, heating repairs, bathroom renovations and tiling. We answer emergencies day and night, and every price is agreed with you before any work starts.",
+  "subtitle": "One local London team for blocked drains, leaks and burst pipes, heating repairs, bathroom renovations and tiling. We answer emergencies day and night, and every price is agreed with you before any work starts.",
   "secondaryButton": "How our pricing works",
   "ticks": [
-    { "icon": "check", "text": "Emergency call-out from just £47" },
-    { "icon": "check", "text": "Price agreed before work starts" },
-    { "icon": "check", "text": "No hidden extras" },
-    { "icon": "clock", "text": "Open 24 hours, 7 days" }
+    {
+      "icon": "check",
+      "text": "Emergency call-out from just £47"
+    },
+    {
+      "icon": "check",
+      "text": "Price agreed before work starts"
+    },
+    {
+      "icon": "check",
+      "text": "No hidden extras"
+    },
+    {
+      "icon": "clock",
+      "text": "Open 24 hours, 7 days"
+    }
   ],
   "form": {
     "title": "Book a plumber",
     "lead": "Tell us what you need. We'll call you straight back to arrange a visit.",
     "needLabel": "What do you need?",
     "needs": [
-      { "label": "Blocked drain", "value": "Blocked drain, sink or toilet" },
-      { "label": "Leak or burst pipe", "value": "Leak or burst pipe" },
-      { "label": "Heating", "value": "Heating" },
-      { "label": "Bathroom", "value": "Bathroom renovation" },
-      { "label": "Tiling", "value": "Tiling" },
-      { "label": "Something else", "value": "Something else" }
+      {
+        "label": "Blocked drain",
+        "value": "Blocked drain, sink or toilet"
+      },
+      {
+        "label": "Leak or burst pipe",
+        "value": "Leak or burst pipe"
+      },
+      {
+        "label": "Heating",
+        "value": "Heating"
+      },
+      {
+        "label": "Bathroom",
+        "value": "Bathroom renovation"
+      },
+      {
+        "label": "Tiling",
+        "value": "Tiling"
+      },
+      {
+        "label": "Something else",
+        "value": "Something else"
+      }
     ],
     "button": "Call me back",
     "previewMessage": "Preview only: nothing was sent. On the live site this goes straight to your phone.",
