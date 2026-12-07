@@ -12,9 +12,6 @@ permalink: /index.html
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ s.pageTitle }}</title>
 <meta name="description" content="{{ s.metaDescription }}">
-{%- if not s.previewMode %}
-<meta name="site-live" content="true">
-{%- endif %}
 {%- set canonicalPath = "/" %}{% set pageTitleFull = s.pageTitle %}{% set pageDescription = s.metaDescription %}
 {% include "seo-head.njk" %}
 {% include "schema.njk" %}
@@ -69,7 +66,7 @@ permalink: /index.html
         </ul>
       </div>
 
-      <form class="quote" id="quote" name="callback" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="quote-h">
+      <form class="quote" id="quote" name="callback" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="quote-h" data-live="{{ 'true' if s.formEnabled else 'false' }}" data-endpoint="/api/lead" data-sending="{{ hero.form.sendingText }}">
         <input type="hidden" name="form-name" value="callback">
         <p hidden><label>Leave this empty <input name="bot-field"></label></p>
         <h2 id="quote-h">{{ hero.form.title }}</h2>
@@ -88,6 +85,7 @@ permalink: /index.html
         </div>
         <button class="btn btn-navy btn-block btn-big" type="submit">{{ hero.form.button }} {{ icon("arrow") }}</button>
         <p class="form-msg" id="form-msg" role="status" hidden>{{ hero.form.previewMessage }}</p>
+        <p class="form-msg form-error" id="form-error" role="alert" hidden>{{ hero.form.errorMessage }} <a href="{{ tel }}">{{ s.phoneDisplay }}</a>.</p>
         <small>{{ hero.form.smallPrint }} <a href="/privacy.html">Privacy policy</a></small>
       </form>
     </div>

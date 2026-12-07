@@ -16,5 +16,6 @@
   "email": "hello@alfiesplumbing.com",
   "insuranceCover": "[£X million]",
   "businessPaymentDays": "[14]",
-  "statusText": "Emergency plumbers available across London · Open 24 hours, 7 days"
+  "statusText": "Emergency plumbers available across London · Open 24 hours, 7 days",
+  "formEnabled": true
 }

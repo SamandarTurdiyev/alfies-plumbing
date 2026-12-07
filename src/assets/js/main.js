@@ -15,15 +15,56 @@
       });
     });
   });
+
+  // Booking form: sends the request to /api/lead, which forwards it to Telegram.
   var form = document.getElementById('quote');
   if (!form) return;
+  var started = Date.now();
+  var button = form.querySelector('button[type="submit"]');
+  var buttonHtml = button.innerHTML;
+  var preview = document.getElementById('form-msg');
+  var error = document.getElementById('form-error');
+
+  function show(el) {
+    el.hidden = false;
+    el.setAttribute('tabindex', '-1');
+    el.focus();
+  }
+
   form.addEventListener('submit', function (ev) {
-    // While "preview mode" is on in the admin panel, the form is not sent.
-    if (document.querySelector('meta[name="site-live"]')) return;
     ev.preventDefault();
-    var msg = document.getElementById('form-msg');
-    msg.hidden = false;
-    msg.setAttribute('tabindex', '-1');
-    msg.focus();
+    error.hidden = true;
+
+    // Form switched off in the admin panel: show the preview note, send nothing.
+    if (form.dataset.live !== 'true') { show(preview); return; }
+    if (!window.fetch) { form.submit(); return; }
+
+    var data = new FormData(form);
+    var payload = {
+      need: data.get('need'),
+      postcode: data.get('postcode'),
+      phone: data.get('phone'),
+      'bot-field': data.get('bot-field'),
+      started: started
+    };
+
+    button.disabled = true;
+    button.textContent = form.dataset.sending || 'Sending…';
+
+    fetch(form.dataset.endpoint, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (res) { return res.json().catch(function () { return {}; }).then(function (b) { return { ok: res.ok && b.ok, body: b }; }); })
+      .then(function (r) {
+        if (r.ok) { window.location.href = form.getAttribute('action'); return; }
+        throw new Error((r.body && r.body.error) || 'send failed');
+      })
+      .catch(function () {
+        button.disabled = false;
+        button.innerHTML = buttonHtml;
+        show(error);
+      });
   });
 })();

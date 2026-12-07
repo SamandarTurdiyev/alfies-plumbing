@@ -108,6 +108,9 @@ input[type="text"], input[type="tel"], select, textarea { width: 100%; font: 16p
 input:focus, select:focus, textarea:focus { outline: none; border-color: var(--blue); background: var(--surface); }
 .quote small { font-size: 13px; color: var(--muted); text-align: center; }
 .form-msg { margin: 0; padding: 12px 14px; border-radius: 8px; background: var(--green-soft); color: var(--text); font-size: 15px; }
+.form-error { background: #FDECEA; }
+.form-error a { font-weight: 700; white-space: nowrap; }
+.quote button[disabled] { opacity: .7; cursor: progress; }
 
 /* Promise strip */
 .promises { border-bottom: 1px solid var(--line); }

@@ -70,7 +70,8 @@ collections:
           - { name: insuranceCover, label: "Public liability insurance (Terms page)", widget: string }
           - { name: businessPaymentDays, label: "Business invoice payment days (Terms page)", widget: string }
           - { name: copyrightYear, label: "Copyright year", widget: string }
-          - { name: previewMode, label: "Preview mode", widget: boolean, hint: "ON: the booking form does not send and the 'Preview' note shows at the bottom. Turn OFF when the real details are in and the site is live." }
+          - { name: formEnabled, label: "Booking form sends requests to Telegram", widget: boolean, default: true, hint: "OFF: the form shows a 'preview only' message and sends nothing." }
+          - { name: previewMode, label: "Show 'Preview' note at the bottom", widget: boolean, hint: "Turn OFF once the real phone number and company details are in." }
           - { name: previewNote, label: "Preview note text", widget: string }
 
       - name: hero
@@ -105,6 +106,8 @@ collections:
                   - { name: value, label: "What you receive in the enquiry", widget: string }
               - { name: button, label: "Submit button text", widget: string }
               - { name: previewMessage, label: "Message shown in preview mode", widget: string }
+              - { name: sendingText, label: "Button text while sending", widget: string }
+              - { name: errorMessage, label: "Error message (the phone number is added after it)", widget: string }
               - { name: smallPrint, label: "Small print under the button", widget: string }
 
       - name: promises

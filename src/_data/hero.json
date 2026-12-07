@@ -54,6 +54,8 @@
     ],
     "button": "Call me back",
     "previewMessage": "Preview only: nothing was sent. On the live site this goes straight to your phone.",
-    "smallPrint": "We usually call back within 15 minutes, 7am to 10pm."
+    "smallPrint": "We usually call back within 15 minutes, 7am to 10pm.",
+    "sendingText": "Sending…",
+    "errorMessage": "Sorry, that didn't send. Please try again, or call us now on"
   }
 }
