@@ -16,7 +16,7 @@
   "emergency": {
     "title": "Emergencies and repairs",
     "feeLabel": "Call-out from",
-    "fee": "£47",
+    "fee": "£0",
     "feeNote": "Depends on how urgent the job is. We confirm the exact fee on the phone before we set off.",
     "steps": [
       "Our plumber checks the problem and explains what's causing it.",
