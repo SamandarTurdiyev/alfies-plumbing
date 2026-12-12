@@ -100,7 +100,7 @@ description: "Terms and conditions of service for Alfie's Plumbing & Drains: cal
   <p class="clause"><b>10.5</b> To cancel under this section, tell us clearly, for example by email. You may use the form below, but you don't have to.</p>
   <div class="box">
     <p><b>Model cancellation form</b> (only complete and return this form if you wish to cancel)</p>
-    <p>To: Alfie's Plumbing &amp; Drains, {{ settings.registeredAddress }}, {{ settings.email }}</p>
+    <p>To: Alfie's Plumbing &amp; Drains, {% if settings.registeredAddress %}{{ settings.registeredAddress }}, {% endif %}{{ settings.email }}</p>
     <p>I hereby give notice that I cancel my contract for the following service: ______<br>
     Ordered on / agreed on: ______<br>
     Name: ______<br>
