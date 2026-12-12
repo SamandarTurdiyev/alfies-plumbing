@@ -31,7 +31,7 @@ description: "Terms and conditions of service for Alfie's Plumbing & Drains: cal
   </nav>
 
   <h2 id="t1">1. About us and these terms</h2>
-  <p class="clause"><b>1.1</b> Alfie's Plumbing &amp; Drains is a trading name of {{ settings.companyLegalName }}, a company registered in England and Wales, company number {{ settings.companyNumber }}, registered office {{ settings.registeredAddress }}. You can contact us on {{ settings.phoneDisplay }} or at <a href="mailto:{{ settings.email }}">{{ settings.email }}</a>.</p>
+  <p class="clause"><b>1.1</b> {% if settings.companyLegalName %}Alfie's Plumbing &amp; Drains is a trading name of {{ settings.companyLegalName }}, a company registered in England and Wales{% if settings.companyNumber %}, company number {{ settings.companyNumber }}{% endif %}{% if settings.registeredAddress %}, registered office {{ settings.registeredAddress }}{% endif %}.{% else %}Alfie's Plumbing &amp; Drains is a plumbing and heating business based in London.{% endif %} You can contact us on {{ settings.phoneDisplay }} or at <a href="mailto:{{ settings.email }}">{{ settings.email }}</a>.</p>
   <p class="clause"><b>1.2</b> In these terms:</p>
   <dl class="defs">
     <dt>"we", "us", "our"</dt><dd>Alfie's Plumbing &amp; Drains.</dd>

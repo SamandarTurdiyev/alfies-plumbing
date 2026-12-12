@@ -302,7 +302,7 @@ permalink: /index.html
       <div><h3>Help</h3><ul><li><a href="#jobs">Recent jobs</a></li><li><a href="#signs">Signs of a blockage</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms</a></li></ul></div>
       <div><h3>Contact</h3><ul><li>{{ s.phoneDisplay }}</li><li>{{ s.email }}</li><li>{{ s.hours }}</li></ul></div>
     </div>
-    <div class="legal">© {{ s.copyrightYear }} {{ s.businessName }}. {{ s.businessName }} is a trading name of {{ s.companyLegalName }}, registered in England and Wales, company no. {{ s.companyNumber }}. Registered office: {{ s.registeredAddress }}.</div>
+    <div class="legal">© {{ s.copyrightYear }} {{ s.businessName }}.{% if s.companyLegalName %} {{ s.businessName }} is a trading name of {{ s.companyLegalName }}, registered in England and Wales{% if s.companyNumber %}, company no. {{ s.companyNumber }}{% endif %}.{% if s.registeredAddress %} Registered office: {{ s.registeredAddress }}.{% endif %}{% endif %}</div>
   </div>
 </footer>
 {%- if s.previewMode and s.previewNote %}

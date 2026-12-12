@@ -64,9 +64,9 @@ collections:
           - { name: wordmarkCaps, label: "Logo: small capitals line", widget: string }
           - { name: pageTitle, label: "Browser tab title (SEO)", widget: string }
           - { name: metaDescription, label: "Google description (SEO)", widget: text }
-          - { name: companyLegalName, label: "Company legal name", widget: string }
-          - { name: companyNumber, label: "Company number", widget: string }
-          - { name: registeredAddress, label: "Registered address", widget: string }
+          - { name: companyLegalName, label: "Company legal name", widget: string, required: false, hint: "Optional. Leave empty to hide the company line in the footer and Terms." }
+          - { name: companyNumber, label: "Company number", widget: string, required: false, hint: "Optional. Leave empty to hide the company line in the footer and Terms." }
+          - { name: registeredAddress, label: "Registered address", widget: string, required: false, hint: "Optional. Leave empty to hide the company line in the footer and Terms." }
           - { name: insuranceCover, label: "Public liability insurance (Terms page)", widget: string }
           - { name: businessPaymentDays, label: "Business invoice payment days (Terms page)", widget: string }
           - { name: copyrightYear, label: "Copyright year", widget: string }
